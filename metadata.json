@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Transport Adventure",
+  "description": "Ինտերակտիվ իսպաներենի դասընթաց Գոռի և Գայանեի մասնակցությամբ։ Ներառում է դիալոգ տրանսպորտի մասին և քերականական նշումներ։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
